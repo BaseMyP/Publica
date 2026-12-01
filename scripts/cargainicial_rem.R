@@ -4,7 +4,7 @@ library(lubridate)
 library(dplyr)
 library(jsonlite)
 
-rem <- read_excel("inputs/historico-relevamiento-expectativas-mercado.xlsx",
+rem <- read_excel("inputs/relevamiento-expectativas-mercado-historico.xlsx",
                   sheet = "Base de Datos Completa",skip = 1) %>% 
   mutate(Referencia = str_remove_all(Referencia,"; [a-z]{3}-[0-9]{2}$")) %>% 
   mutate(Referencia = str_remove_all(Referencia,"; Trim\\. [A-Z]{1,2}-[0-9]{2}$")) %>% 
