@@ -13,7 +13,7 @@
     "fuente": "BCRA",
     "fuente_original": "BCRA",
     "fuente_formato": "EXCEL",
-    "ultima_actualizacion": ["2026-09-30", "2026-09-30", "2026-09-30", "2026-09-30", "2026-09-30", "2026-09-30", "2026-09-30"],
+    "ultima_actualizacion": ["2026-10-30", "2026-10-30", "2026-10-30", "2026-10-30", "2026-10-30", "2026-10-30", "2026-10-30"],
     "fecha_inicio": "2016-06-30",
     "url_original": "https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/informes/historico-relevamiento-expectativas-mercado.xlsx",
     "revisable": true,
@@ -5106,6 +5106,12 @@
       "fecha": "2026-11-01",
       "valor": 1579.9207,
       "realtime_start": "2026-09-30",
+      "realtime_end": "2026-10-29"
+    },
+    {
+      "fecha": "2026-11-01",
+      "valor": 1558.4818,
+      "realtime_start": "2026-10-30",
       "realtime_end": "9999-12-31"
     },
     {
@@ -5136,6 +5142,12 @@
       "fecha": "2026-12-01",
       "valor": 1614.3223,
       "realtime_start": "2026-09-30",
+      "realtime_end": "2026-10-29"
+    },
+    {
+      "fecha": "2026-12-01",
+      "valor": 1590,
+      "realtime_start": "2026-10-30",
       "realtime_end": "9999-12-31"
     },
     {
@@ -5160,6 +5172,12 @@
       "fecha": "2027-01-01",
       "valor": 1644,
       "realtime_start": "2026-09-30",
+      "realtime_end": "2026-10-29"
+    },
+    {
+      "fecha": "2027-01-01",
+      "valor": 1618.8321,
+      "realtime_start": "2026-10-30",
       "realtime_end": "9999-12-31"
     },
     {
@@ -5178,6 +5196,12 @@
       "fecha": "2027-02-01",
       "valor": 1672,
       "realtime_start": "2026-09-30",
+      "realtime_end": "2026-10-29"
+    },
+    {
+      "fecha": "2027-02-01",
+      "valor": 1649.1788,
+      "realtime_start": "2026-10-30",
       "realtime_end": "9999-12-31"
     },
     {
@@ -5190,12 +5214,24 @@
       "fecha": "2027-03-01",
       "valor": 1704,
       "realtime_start": "2026-09-30",
+      "realtime_end": "2026-10-29"
+    },
+    {
+      "fecha": "2027-03-01",
+      "valor": 1676.8922,
+      "realtime_start": "2026-10-30",
       "realtime_end": "9999-12-31"
     },
     {
       "fecha": "2027-04-01",
       "valor": 1789,
       "realtime_start": "2026-04-30",
+      "realtime_end": "2026-10-29"
+    },
+    {
+      "fecha": "2027-04-01",
+      "valor": 1701.5418,
+      "realtime_start": "2026-10-30",
       "realtime_end": "9999-12-31"
     },
     {
@@ -5226,6 +5262,12 @@
       "fecha": "2027-09-01",
       "valor": 1945.05,
       "realtime_start": "2026-09-30",
+      "realtime_end": "9999-12-31"
+    },
+    {
+      "fecha": "2027-10-01",
+      "valor": 1984.9066,
+      "realtime_start": "2026-10-30",
       "realtime_end": "9999-12-31"
     }
   ]
