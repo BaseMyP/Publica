@@ -14,7 +14,7 @@
     "fuente_original": "BCRA",
     "fuente_formato": "API_BCRA",
     "id_original": 30,
-    "ultima_actualizacion": "2026-11-28T12:00:00Z",
+    "ultima_actualizacion": "2026-12-01T12:00:00Z",
     "fecha_inicio": "2002-02-02",
     "url_original": "https://www.bcra.gob.ar/principales-variables-datos/?serie=3540",
     "revisable": false,
@@ -54415,6 +54415,24 @@
       "fecha": "2026-11-28",
       "valor": 878.9428,
       "realtime_start": "2026-11-28",
+      "realtime_end": "9999-12-31"
+    },
+    {
+      "fecha": "2026-11-29",
+      "valor": 879.5806,
+      "realtime_start": "2026-12-01",
+      "realtime_end": "9999-12-31"
+    },
+    {
+      "fecha": "2026-11-30",
+      "valor": 880.2189,
+      "realtime_start": "2026-12-01",
+      "realtime_end": "9999-12-31"
+    },
+    {
+      "fecha": "2026-12-01",
+      "valor": 880.8576,
+      "realtime_start": "2026-12-01",
       "realtime_end": "9999-12-31"
     }
   ]
