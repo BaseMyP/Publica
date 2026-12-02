@@ -14,7 +14,7 @@
     "fuente_original": "Matba Rofex",
     "fuente_formato": "API",
     "id_original": "DLR",
-    "ultima_actualizacion": "2026-11-01T12:00:00Z",
+    "ultima_actualizacion": "2026-12-02T12:00:00Z",
     "revisable": true,
     "notas": {}
   },
@@ -1373,6 +1373,12 @@
       "fecha": "2026-12-31",
       "valor": 1598,
       "realtime_start": "2026-10-30",
+      "realtime_end": "2026-12-02"
+    },
+    {
+      "fecha": "2026-12-31",
+      "valor": 1643,
+      "realtime_start": "2026-11-30",
       "realtime_end": "9999-12-31"
     },
     {
@@ -1427,6 +1433,12 @@
       "fecha": "2027-01-31",
       "valor": 1626.5,
       "realtime_start": "2026-10-30",
+      "realtime_end": "2026-12-02"
+    },
+    {
+      "fecha": "2027-01-31",
+      "valor": 1674.5,
+      "realtime_start": "2026-11-30",
       "realtime_end": "9999-12-31"
     },
     {
@@ -1475,6 +1487,12 @@
       "fecha": "2027-02-28",
       "valor": 1653.5,
       "realtime_start": "2026-10-30",
+      "realtime_end": "2026-12-02"
+    },
+    {
+      "fecha": "2027-02-28",
+      "valor": 1706.5,
+      "realtime_start": "2026-11-30",
       "realtime_end": "9999-12-31"
     },
     {
@@ -1517,6 +1535,12 @@
       "fecha": "2027-03-31",
       "valor": 1687,
       "realtime_start": "2026-10-30",
+      "realtime_end": "2026-12-02"
+    },
+    {
+      "fecha": "2027-03-31",
+      "valor": 1742.5,
+      "realtime_start": "2026-11-30",
       "realtime_end": "9999-12-31"
     },
     {
@@ -1553,6 +1577,12 @@
       "fecha": "2027-04-30",
       "valor": 1717,
       "realtime_start": "2026-10-30",
+      "realtime_end": "2026-12-02"
+    },
+    {
+      "fecha": "2027-04-30",
+      "valor": 1777,
+      "realtime_start": "2026-11-30",
       "realtime_end": "9999-12-31"
     },
     {
@@ -1583,6 +1613,12 @@
       "fecha": "2027-05-31",
       "valor": 1750.5,
       "realtime_start": "2026-10-30",
+      "realtime_end": "2026-12-02"
+    },
+    {
+      "fecha": "2027-05-31",
+      "valor": 1810,
+      "realtime_start": "2026-11-30",
       "realtime_end": "9999-12-31"
     },
     {
@@ -1607,6 +1643,12 @@
       "fecha": "2027-06-30",
       "valor": 1782,
       "realtime_start": "2026-10-30",
+      "realtime_end": "2026-12-02"
+    },
+    {
+      "fecha": "2027-06-30",
+      "valor": 1845,
+      "realtime_start": "2026-11-30",
       "realtime_end": "9999-12-31"
     },
     {
@@ -1625,6 +1667,12 @@
       "fecha": "2027-07-31",
       "valor": 1816,
       "realtime_start": "2026-10-30",
+      "realtime_end": "2026-12-02"
+    },
+    {
+      "fecha": "2027-07-31",
+      "valor": 1879,
+      "realtime_start": "2026-11-30",
       "realtime_end": "9999-12-31"
     },
     {
@@ -1637,24 +1685,48 @@
       "fecha": "2027-08-31",
       "valor": 1853,
       "realtime_start": "2026-10-30",
+      "realtime_end": "2026-12-02"
+    },
+    {
+      "fecha": "2027-08-31",
+      "valor": 1921.5,
+      "realtime_start": "2026-11-30",
       "realtime_end": "9999-12-31"
     },
     {
       "fecha": "2027-09-30",
       "valor": 1905.5,
       "realtime_start": "2026-10-30",
+      "realtime_end": "2026-12-02"
+    },
+    {
+      "fecha": "2027-09-30",
+      "valor": 1964.5,
+      "realtime_start": "2026-11-30",
       "realtime_end": "9999-12-31"
     },
     {
       "fecha": "2027-10-31",
       "valor": 1950.5,
       "realtime_start": "2026-10-30",
+      "realtime_end": "2026-12-02"
+    },
+    {
+      "fecha": "2027-10-31",
+      "valor": 2035,
+      "realtime_start": "2026-11-30",
       "realtime_end": "9999-12-31"
     },
     {
       "fecha": "2027-11-30",
       "valor": 2006.5,
       "realtime_start": "2026-10-30",
+      "realtime_end": "2026-12-02"
+    },
+    {
+      "fecha": "2027-11-30",
+      "valor": 2157,
+      "realtime_start": "2026-11-30",
       "realtime_end": "9999-12-31"
     }
   ]
