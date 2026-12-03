@@ -14,7 +14,7 @@
     "fuente_original": "BCRA",
     "fuente_formato": "API_BCRA",
     "id_original": 107,
-    "ultima_actualizacion": "2026-12-02T12:00:00Z",
+    "ultima_actualizacion": "2026-12-03T12:00:00Z",
     "fecha_inicio": "2002-12-31",
     "url_original": "https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/series.xlsm",
     "revisable": false,
@@ -35443,6 +35443,12 @@
       "fecha": "2026-11-20",
       "valor": 46281,
       "realtime_start": "2026-11-28",
+      "realtime_end": "2026-12-03"
+    },
+    {
+      "fecha": "2026-11-20",
+      "valor": 46278,
+      "realtime_start": "2026-12-03",
       "realtime_end": "9999-12-31"
     },
     {
@@ -35455,18 +35461,42 @@
       "fecha": "2026-11-24",
       "valor": 46437,
       "realtime_start": "2026-12-01",
+      "realtime_end": "2026-12-03"
+    },
+    {
+      "fecha": "2026-11-24",
+      "valor": 46444,
+      "realtime_start": "2026-12-03",
       "realtime_end": "9999-12-31"
     },
     {
       "fecha": "2026-11-25",
       "valor": 46682,
       "realtime_start": "2026-12-01",
+      "realtime_end": "2026-12-03"
+    },
+    {
+      "fecha": "2026-11-25",
+      "valor": 46691,
+      "realtime_start": "2026-12-03",
       "realtime_end": "9999-12-31"
     },
     {
       "fecha": "2026-11-26",
       "valor": 46772,
       "realtime_start": "2026-12-02",
+      "realtime_end": "2026-12-03"
+    },
+    {
+      "fecha": "2026-11-26",
+      "valor": 46780,
+      "realtime_start": "2026-12-03",
+      "realtime_end": "9999-12-31"
+    },
+    {
+      "fecha": "2026-11-27",
+      "valor": 46690,
+      "realtime_start": "2026-12-03",
       "realtime_end": "9999-12-31"
     }
   ]
