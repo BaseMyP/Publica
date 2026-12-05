@@ -13,7 +13,7 @@
     "fuente_original": "INDEC",
     "fuente_formato": "CSV_ICA",
     "id_original": "ica_exportacion_combustible_energia",
-    "ultima_actualizacion": "2026-11-28",
+    "ultima_actualizacion": "2026-12-05",
     "fecha_inicio": "1992-01-01",
     "url_original": "https://infra.datos.gob.ar/catalog/sspm/dataset/74/distribution/74.3/download/intercambio-comercial-argentino-mensual.csv",
     "revisable": true,
@@ -2537,8 +2537,14 @@
     {
       "fecha": "2026-09-01",
       "realtime_start": "2026-11-28",
-      "realtime_end": "9999-12-31",
+      "realtime_end": "2026-12-05",
       "valor": 1781.3762
+    },
+    {
+      "fecha": "2026-09-01",
+      "realtime_start": "2026-12-05",
+      "realtime_end": "9999-12-31",
+      "valor": 1739.6701
     },
     {
       "fecha": "2026-10-01",
