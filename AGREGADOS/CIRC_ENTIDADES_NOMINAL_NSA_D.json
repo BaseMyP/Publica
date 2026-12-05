@@ -14,7 +14,7 @@
     "fuente_original": "BCRA",
     "fuente_formato": "API_BCRA",
     "id_original": 68,
-    "ultima_actualizacion": "2026-12-04T12:00:00Z",
+    "ultima_actualizacion": "2026-12-05T12:00:00Z",
     "fecha_inicio": "2003-01-02",
     "url_original": "https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/series.xlsm",
     "revisable": false,
@@ -37531,6 +37531,12 @@
       "fecha": "2026-11-19",
       "valor": 2490405,
       "realtime_start": "2026-12-01",
+      "realtime_end": "2026-12-05"
+    },
+    {
+      "fecha": "2026-11-19",
+      "valor": 2491180,
+      "realtime_start": "2026-12-05",
       "realtime_end": "9999-12-31"
     },
     {
@@ -37549,6 +37555,12 @@
       "fecha": "2026-11-20",
       "valor": 2453735,
       "realtime_start": "2026-12-02",
+      "realtime_end": "2026-12-05"
+    },
+    {
+      "fecha": "2026-11-20",
+      "valor": 2461380,
+      "realtime_start": "2026-12-05",
       "realtime_end": "9999-12-31"
     },
     {
@@ -37573,6 +37585,12 @@
       "fecha": "2026-11-25",
       "valor": 2558636,
       "realtime_start": "2026-12-02",
+      "realtime_end": "2026-12-05"
+    },
+    {
+      "fecha": "2026-11-25",
+      "valor": 2570618,
+      "realtime_start": "2026-12-05",
       "realtime_end": "9999-12-31"
     },
     {
@@ -37585,12 +37603,30 @@
       "fecha": "2026-11-26",
       "valor": 2577928,
       "realtime_start": "2026-12-03",
+      "realtime_end": "2026-12-05"
+    },
+    {
+      "fecha": "2026-11-26",
+      "valor": 2579277,
+      "realtime_start": "2026-12-05",
       "realtime_end": "9999-12-31"
     },
     {
       "fecha": "2026-11-27",
       "valor": 2613138,
       "realtime_start": "2026-12-03",
+      "realtime_end": "9999-12-31"
+    },
+    {
+      "fecha": "2026-11-30",
+      "valor": 2564853,
+      "realtime_start": "2026-12-05",
+      "realtime_end": "9999-12-31"
+    },
+    {
+      "fecha": "2026-12-01",
+      "valor": 2682845,
+      "realtime_start": "2026-12-05",
       "realtime_end": "9999-12-31"
     }
   ]
