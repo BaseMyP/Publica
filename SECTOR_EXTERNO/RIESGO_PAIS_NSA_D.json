@@ -14,7 +14,7 @@
     "fuente_original": "JP Morgan",
     "fuente_formato": "Scraping HTML",
     "id_original": "RIESGO PAIS",
-    "ultima_actualizacion": "2026-12-10T12:00:00Z",
+    "ultima_actualizacion": "2026-12-11T12:00:00Z",
     "revisable": true,
     "notas": {}
   },
@@ -48665,6 +48665,18 @@
       "fecha": "2026-12-10",
       "valor": 906,
       "realtime_start": "2026-12-10",
+      "realtime_end": "2026-12-11"
+    },
+    {
+      "fecha": "2026-12-10",
+      "valor": 923,
+      "realtime_start": "2026-12-11",
+      "realtime_end": "9999-12-31"
+    },
+    {
+      "fecha": "2026-12-11",
+      "valor": 927,
+      "realtime_start": "2026-12-11",
       "realtime_end": "9999-12-31"
     }
   ]
