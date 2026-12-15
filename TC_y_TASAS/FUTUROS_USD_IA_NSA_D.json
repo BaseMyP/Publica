@@ -13,7 +13,7 @@
     "fuente_original": "MAE",
     "fuente_formato": "API_MAE_FUTUROS",
     "id_original": "FUTUROS_USD",
-    "ultima_actualizacion": "2026-12-12T12:00:00Z",
+    "ultima_actualizacion": "2026-12-15T12:00:00Z",
     "revisable": true,
     "notas": {}
   },
@@ -1852,6 +1852,18 @@
       "fecha": "2026-12-10",
       "valor": 4405946,
       "realtime_start": "2026-12-11",
+      "realtime_end": "9999-12-31"
+    },
+    {
+      "fecha": "2026-12-11",
+      "valor": 4520826,
+      "realtime_start": "2026-12-15",
+      "realtime_end": "9999-12-31"
+    },
+    {
+      "fecha": "2026-12-14",
+      "valor": 4555788,
+      "realtime_start": "2026-12-15",
       "realtime_end": "9999-12-31"
     }
   ]
