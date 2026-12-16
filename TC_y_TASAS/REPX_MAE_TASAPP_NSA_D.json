@@ -13,7 +13,7 @@
     "fuente_original": "MAE",
     "fuente_formato": "API_MAE",
     "id_original": "REPX",
-    "ultima_actualizacion": "2026-12-15T12:00:00Z",
+    "ultima_actualizacion": "2026-12-16T12:00:00Z",
     "revisable": true,
     "notas": {}
   },
@@ -1882,6 +1882,12 @@
       "fecha": "2026-12-15",
       "valor": 22.52,
       "realtime_start": "2026-12-15",
+      "realtime_end": "2026-12-16"
+    },
+    {
+      "fecha": "2026-12-15",
+      "valor": 22.1915,
+      "realtime_start": "2026-12-16",
       "realtime_end": "9999-12-31"
     }
   ]
