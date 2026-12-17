@@ -14,7 +14,7 @@
     "fuente_original": "INDEC",
     "fuente_formato": "API_INDEC",
     "id_original": "149.1_SOR_PRIADO_OCTU_0_25",
-    "ultima_actualizacion": "2026-11-17T12:00:00Z",
+    "ultima_actualizacion": "2026-12-17T12:00:00Z",
     "fecha_inicio": "2015-10-01",
     "url_original": "https://datosgobar.github.io/series-tiempo-ar-explorer/#/series/?ids=149.1_SOR_PRIADO_OCTU_0_25",
     "revisable": false,
@@ -22,10 +22,11 @@
     "url_csv": "https://infra.datos.gob.ar/catalog/sspm/dataset/149/distribution/149.1/download/indice-salarios-periodicidad-mensual-base-octubre-2016.csv",
     "col_csv": "indice_salarios_registrado_sector_privado",
     "parametros_api": {
-       "endpoint": "indice_salarios",
-       "filtros_extra": {
-         "descripcion": "eq.Sector privado registrado",
-         "tipo_de_indicador": "eq.Indice"}
+      "endpoint": "indice_salarios",
+      "filtros_extra": {
+        "descripcion": "eq.Sector privado registrado",
+        "tipo_de_indicador": "eq.Indice"
+      }
     }
   },
   "observaciones": [
@@ -831,6 +832,12 @@
       "fecha": "2026-09-01",
       "valor": 10357.14,
       "realtime_start": "2026-11-17",
+      "realtime_end": "9999-12-31"
+    },
+    {
+      "fecha": "2026-10-01",
+      "valor": 10574.77,
+      "realtime_start": "2026-12-17",
       "realtime_end": "9999-12-31"
     }
   ]
