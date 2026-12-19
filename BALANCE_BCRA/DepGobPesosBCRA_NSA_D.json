@@ -14,7 +14,7 @@
     "fuente_original": "BCRA",
     "fuente_formato": "Excel",
     "id_original": "32",
-    "ultima_actualizacion": "2026-12-18T12:00:00Z",
+    "ultima_actualizacion": "2026-12-19T12:00:00Z",
     "url_original": "https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/diar_bas.xls",
     "revisable": true,
     "notas": "Hoja: Serie_diaria"
@@ -4296,6 +4296,12 @@
       "fecha": "2026-12-15",
       "valor": 3635211.6964,
       "realtime_start": "2026-12-18",
+      "realtime_end": "9999-12-31"
+    },
+    {
+      "fecha": "2026-12-16",
+      "valor": 3635645.9789,
+      "realtime_start": "2026-12-19",
       "realtime_end": "9999-12-31"
     }
   ]
