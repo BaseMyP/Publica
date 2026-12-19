@@ -14,7 +14,7 @@
     "fuente_original": "BCRA",
     "fuente_formato": "Excel",
     "id_original": "31",
-    "ultima_actualizacion": "2026-12-13T12:00:00Z",
+    "ultima_actualizacion": "2026-12-19T12:00:00Z",
     "url_original": "https://www.bcra.gob.ar/Pdfs/PublicacionesEstadisticas/perser_priv.xls",
     "revisable": true,
     "notas": "Hoja: Dep-tot"
@@ -1902,6 +1902,12 @@
       "fecha": "2026-01-01",
       "valor": 35243356.132,
       "realtime_start": "2026-10-21",
+      "realtime_end": "2026-12-19"
+    },
+    {
+      "fecha": "2026-01-01",
+      "valor": 35243374.44,
+      "realtime_start": "2026-12-19",
       "realtime_end": "9999-12-31"
     },
     {
@@ -1914,12 +1920,24 @@
       "fecha": "2026-03-01",
       "valor": 34178533.288,
       "realtime_start": "2026-10-21",
+      "realtime_end": "2026-12-19"
+    },
+    {
+      "fecha": "2026-03-01",
+      "valor": 34178554.58,
+      "realtime_start": "2026-12-19",
       "realtime_end": "9999-12-31"
     },
     {
       "fecha": "2026-04-01",
       "valor": 34640437.155,
       "realtime_start": "2026-10-21",
+      "realtime_end": "2026-12-19"
+    },
+    {
+      "fecha": "2026-04-01",
+      "valor": 34640442.89,
+      "realtime_start": "2026-12-19",
       "realtime_end": "9999-12-31"
     },
     {
@@ -1944,6 +1962,12 @@
       "fecha": "2026-07-01",
       "valor": 39024829.996,
       "realtime_start": "2026-10-21",
+      "realtime_end": "2026-12-19"
+    },
+    {
+      "fecha": "2026-07-01",
+      "valor": 39024829.028,
+      "realtime_start": "2026-12-19",
       "realtime_end": "9999-12-31"
     },
     {
@@ -1962,6 +1986,18 @@
       "fecha": "2026-09-01",
       "valor": 40981969.672,
       "realtime_start": "2026-11-14",
+      "realtime_end": "2026-12-19"
+    },
+    {
+      "fecha": "2026-09-01",
+      "valor": 41061778.341,
+      "realtime_start": "2026-12-19",
+      "realtime_end": "9999-12-31"
+    },
+    {
+      "fecha": "2026-10-01",
+      "valor": 42269974.714,
+      "realtime_start": "2026-12-19",
       "realtime_end": "9999-12-31"
     }
   ]

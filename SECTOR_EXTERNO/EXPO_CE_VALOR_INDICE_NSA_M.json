@@ -13,7 +13,7 @@
     "fuente": "INDEC",
     "fuente_original": "INDEC",
     "fuente_formato": "Excel",
-    "ultima_actualizacion": "2026-12-13T12:00:00Z",
+    "ultima_actualizacion": "2026-12-19T12:00:00Z",
     "fecha_inicio": "2004-01-01",
     "url_original": "https://www.indec.gob.ar/ftp/cuadros/economia/serie_mensual_indices_expo.xls",
     "revisable": true,
@@ -1764,6 +1764,12 @@
       "fecha": "2025-12-01",
       "valor": 207.2077,
       "realtime_start": "2026-12-13",
+      "realtime_end": "2026-12-19"
+    },
+    {
+      "fecha": "2025-12-01",
+      "valor": 207.2077,
+      "realtime_start": "2026-12-19",
       "realtime_end": "9999-12-31"
     },
     {
@@ -1860,6 +1866,12 @@
       "fecha": "2026-10-01",
       "valor": 336.5793,
       "realtime_start": "2026-11-21",
+      "realtime_end": "9999-12-31"
+    },
+    {
+      "fecha": "2026-11-01",
+      "valor": 372.3819,
+      "realtime_start": "2026-12-19",
       "realtime_end": "9999-12-31"
     }
   ]

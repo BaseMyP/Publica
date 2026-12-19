@@ -14,7 +14,7 @@
     "fuente_original": "Secretaría de Finanzas",
     "fuente_formato": "Excel",
     "id_original": ["ORGANISMOS INTERNACIONALES", "ORGANISMOS OFICIALES"],
-    "ultima_actualizacion": "2026-12-13T12:00:00Z",
+    "ultima_actualizacion": "2026-12-19T12:00:00Z",
     "url_original": "https://www.argentina.gob.ar/sites/default/files/boletin_mensual_31_05_2026_1.xlsx",
     "revisable": true,
     "notas": "Hoja: A.1"
@@ -600,6 +600,12 @@
       "fecha": "2026-10-01",
       "valor": 97766.7,
       "realtime_start": "2026-11-21",
+      "realtime_end": "9999-12-31"
+    },
+    {
+      "fecha": "2026-11-01",
+      "valor": 97039.1,
+      "realtime_start": "2026-12-19",
       "realtime_end": "9999-12-31"
     }
   ]
