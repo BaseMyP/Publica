@@ -127,7 +127,7 @@ for (id in series_a_actualizar) {
     base_actual$observaciones <- obs_final
     base_actual$metadatos$ultima_actualizacion <- paste0(as.character(Sys.Date()), "T12:00:00Z")
     
-    write_json(base_actual, path_archivo, pretty = TRUE, auto_unbox = TRUE)
+    write_json(base_actual, path_archivo, pretty = TRUE, auto_unbox = TRUE, digits = NA)
   } else {
     warning(sprintf("La serie %s no existe en la base. Ignorando.", id))
   }

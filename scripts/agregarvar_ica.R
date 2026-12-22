@@ -121,7 +121,7 @@ for (col in columnas_series) {
   )
   
   path_archivo <- file.path(tema_fijo, paste0(serie_id, ".json"))
-  write_json(objeto_json, path_archivo, pretty = TRUE, auto_unbox = TRUE)
+  write_json(objeto_json, path_archivo, pretty = TRUE, auto_unbox = TRUE, digits = NA)
   
   # Actualizar catálogo
   update_catalogo(

@@ -111,7 +111,7 @@ for (serie_id in names(series_diar_bas)) {
   # Guardado
   lista_final <- list(serie_id = serie_id, metadatos = meta_actual, observaciones = df_serie)
   path_archivo <- file.path(tema_fijo, paste0(serie_id, ".json"))
-  write_json(lista_final, path_archivo, pretty = TRUE, auto_unbox = TRUE)
+  write_json(lista_final, path_archivo, pretty = TRUE, auto_unbox = TRUE, digits = NA)
   
   # Actualizar Catálogo (Registramos con un método ETL específico)
   update_catalogo(serie_id = serie_id, metadatos = meta_actual, metodo_etl = "EXCEL_diar_bas", tema = tema_fijo)

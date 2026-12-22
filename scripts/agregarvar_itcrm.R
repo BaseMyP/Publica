@@ -68,7 +68,7 @@ for (serie_id in names(config_itcr)) {
     arrange(fecha) %>%
     transmute(
       fecha = as.character(fecha),
-      valor = round(valor, 4),
+      valor = valor,
       realtime_start = hoy,
       realtime_end = "9999-12-31"
     )
@@ -98,7 +98,7 @@ for (serie_id in names(config_itcr)) {
   # Guardado
   lista_final <- list(serie_id = serie_id, metadatos = meta_actual, observaciones = df_serie)
   path_archivo <- file.path(tema_fijo, paste0(serie_id, ".json"))
-  write_json(lista_final, path_archivo, pretty = TRUE, auto_unbox = TRUE)
+  write_json(lista_final, path_archivo, pretty = TRUE, auto_unbox = TRUE, digits = NA)
   
   # Actualizar Catálogo
   update_catalogo(serie_id = serie_id, metadatos = meta_actual, metodo_etl = "EXCEL_ITCR", tema = tema_fijo)

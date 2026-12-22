@@ -77,7 +77,7 @@ meta_caucion <- list(
 lista_final <- list(serie_id = serie_id, metadatos = meta_caucion, observaciones = obs_final)
 path_archivo <- file.path(tema_fijo, paste0(serie_id, ".json"))
 
-write_json(lista_final, path_archivo, pretty = TRUE, auto_unbox = TRUE)
+write_json(lista_final, path_archivo, pretty = TRUE, auto_unbox = TRUE, digits = NA)
 update_catalogo(serie_id = serie_id, metadatos = meta_caucion, metodo_etl = "API_MAE", tema = tema_fijo)
 
 message("¡Carga inicial finalizada con éxito!")

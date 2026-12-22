@@ -152,7 +152,7 @@ for (i in 1:nrow(catalogo_ica)) {
     base_actual$metadatos$ultima_actualizacion <- Sys.Date()
     base_actual$observaciones <- datos_finales
     
-    write_json(base_actual, path_archivo, pretty = TRUE, auto_unbox = TRUE)
+    write_json(base_actual, path_archivo, pretty = TRUE, auto_unbox = TRUE, digits = NA)
     hubo_actualizaciones <- TRUE
   } else {
     message(sprintf("[%s/%s] Sin novedades en: %s", i, nrow(catalogo_ica), serie_id))

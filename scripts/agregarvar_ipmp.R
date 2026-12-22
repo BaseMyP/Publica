@@ -90,7 +90,7 @@ for (id_serie in names(series_config)) {
   # Guardar JSON
   lista_final <- list(serie_id = id_serie, metadatos = meta_actual, observaciones = df_serie)
   path_archivo <- file.path(tema_fijo, paste0(id_serie, ".json"))
-  write_json(lista_final, path_archivo, pretty = TRUE, auto_unbox = TRUE)
+  write_json(lista_final, path_archivo, pretty = TRUE, auto_unbox = TRUE, digits = NA)
   
   # Actualizar catálogo
   update_catalogo(serie_id = id_serie, metadatos = meta_actual, metodo_etl = "EXCEL_IPMP", tema = tema_fijo)

@@ -75,7 +75,7 @@ if (!dir.exists(tema_fijo)) dir.create(tema_fijo, recursive = TRUE)
 lista_final <- list(serie_id = serie_id, metadatos = meta_ccl, observaciones = obs_final)
 path_archivo <- file.path(tema_fijo, paste0(serie_id, ".json"))
 
-write_json(lista_final, path_archivo, pretty = TRUE, auto_unbox = TRUE)
+write_json(lista_final, path_archivo, pretty = TRUE, auto_unbox = TRUE, digits = NA)
 
 update_catalogo(serie_id = serie_id, metadatos = meta_ccl, metodo_etl = "API_AMBITO", tema = tema_fijo)
 

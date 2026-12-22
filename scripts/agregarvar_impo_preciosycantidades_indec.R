@@ -286,7 +286,7 @@ for (serie_id in names(series)) {
     salida,
     file.path(tema, paste0(serie_id, ".json")),
     pretty = TRUE,
-    auto_unbox = TRUE
+    auto_unbox = TRUE, digits = NA
   )
   
   update_catalogo(

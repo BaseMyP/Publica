@@ -155,7 +155,8 @@ fetch_imf_sdmx30_pais <- function(pais_iso3) {
       ),
       
       fecha = as.character(as.Date(fecha_str, format = "%Y-%m-%d")),
-      valor = round(suppressWarnings(as.numeric(as.character(OBS_VALUE))), 4)
+      #valor = round(suppressWarnings(as.numeric(as.character(OBS_VALUE))), 4)
+      valor = suppressWarnings(as.numeric(as.character(OBS_VALUE)))
     ) %>%
     select(pais_iso3, fecha, valor) %>%
     filter(!is.na(fecha), !is.na(valor)) %>%
@@ -329,7 +330,7 @@ update_imf_json_serie <- function(
     lista_final,
     path_archivo,
     pretty = TRUE,
-    auto_unbox = TRUE
+    auto_unbox = TRUE, digits = NA
   )
   
   message("  > Serie guardada con éxito: ", path_archivo)

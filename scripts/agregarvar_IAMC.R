@@ -113,7 +113,7 @@ if (!"BONOSPESOS_IAMC_INDICE_D" %in% ids_existentes) {
     catalogo,
     path = ruta_catalogo,
     auto_unbox = TRUE,
-    pretty = TRUE
+    pretty = TRUE, digits = NA
   )
   message("Serie agregada correctamente a catalogo.json y guardada en ", ruta_serie)
 } else {
