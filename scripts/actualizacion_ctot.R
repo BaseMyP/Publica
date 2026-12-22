@@ -76,7 +76,8 @@ fetch_imf_sdmx30_pais <- function(pais_iso3) {
         TRUE                               ~ time_str
       ),
       fecha = as.character(as.Date(fecha_str, format = "%Y-%m-%d")),
-      valor = round(suppressWarnings(as.numeric(as.character(OBS_VALUE))), 4)
+      #valor = round(suppressWarnings(as.numeric(as.character(OBS_VALUE))), 4)
+      valor = suppressWarnings(as.numeric(as.character(OBS_VALUE)))
     ) %>%
     select(fecha, valor) %>%
     filter(!is.na(fecha), !is.na(valor)) %>%
@@ -166,7 +167,7 @@ update_imf_json_serie <- function(serie_id, tema, metadatos_fijos, df_obs) {
                                 ]
                               )
                               
-                              write_json(lista_final, path_archivo, pretty = TRUE, auto_unbox = TRUE)
+                              write_json(lista_final, path_archivo, pretty = TRUE, auto_unbox = TRUE, digits = NA)
                               message("  > Serie actualizada con éxito: ", path_archivo)
                               
                               update_catalogo(

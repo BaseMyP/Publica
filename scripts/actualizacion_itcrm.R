@@ -62,7 +62,7 @@ for (serie_id in names(config_itcr)) {
     nuevo_df <- nuevo_df %>%
       filter(!is.na(fecha)) %>%
       select(fecha, valor) %>%
-      mutate(fecha = as.character(fecha), valor = round(valor, 4))
+      mutate(fecha = as.character(fecha), valor = valor)
     
     # Separar historia y vigencia
     base_actual <- fromJSON(path_archivo)
@@ -100,7 +100,7 @@ for (serie_id in names(config_itcr)) {
     base_actual$metadatos$ultima_actualizacion <- paste0(hoy, "T12:00:00Z")
     base_actual$observaciones <- obs_consolidadas
     
-    write_json(base_actual, path_archivo, pretty = TRUE, auto_unbox = TRUE)
+    write_json(base_actual, path_archivo, pretty = TRUE, auto_unbox = TRUE, digits = NA)
     message("✓ Actualizada: ", serie_id)
   }
 }

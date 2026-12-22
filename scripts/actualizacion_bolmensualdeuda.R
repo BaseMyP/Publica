@@ -127,7 +127,7 @@ for (i in 1:nrow(catalogo_bolmenfinanzas)) {
     base_actual$metadatos$ultima_actualizacion <- paste0(hoy, "T12:00:00Z")
     base_actual$observaciones <- obs_consolidadas
     
-    write_json(base_actual, path_archivo, pretty = TRUE, auto_unbox = TRUE)
+    write_json(base_actual, path_archivo, pretty = TRUE, auto_unbox = TRUE, digits = NA)
     message("✓ Actualizada: ", serie_id)
   }
 }

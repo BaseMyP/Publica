@@ -78,6 +78,6 @@ for (i in 1:nrow(catalogo_futuros)) {
   base_actual$metadatos$ultima_actualizacion <- paste0(hoy, "T12:00:00Z")
   base_actual$observaciones <- bind_rows(obs_historicas, obs_vigentes_que_cambiaron, obs_vigentes_sin_cambio, nuevas_inserciones) %>% arrange(fecha, realtime_start)
   
-  write_json(base_actual, path_archivo, pretty = TRUE, auto_unbox = TRUE)
+  write_json(base_actual, path_archivo, pretty = TRUE, auto_unbox = TRUE, digits = NA)
   message("✓ Actualizada: ", serie_id)
 }
