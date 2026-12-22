@@ -1413,7 +1413,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CC_TOTAL_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CC_BIENES_TOTAL_NSA_M",
@@ -1421,7 +1421,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CC_BIENES_TOTAL_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CC_BIENES_EXPO_NSA_M",
@@ -1429,7 +1429,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CC_BIENES_EXPO_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CC_BIENES_IMPO_NSA_M",
@@ -1437,7 +1437,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CC_BIENES_IMPO_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CC_SERVICIOS_TOTAL_NSA_M",
@@ -1445,7 +1445,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CC_SERVICIOS_TOTAL_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CC_SERVICIOS_INGRESOS_NSA_M",
@@ -1453,7 +1453,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CC_SERVICIOS_INGRESOS_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CC_SERVICIOS_EGRESOS_NSA_M",
@@ -1461,7 +1461,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CC_SERVICIOS_EGRESOS_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CC_INGPRIM_TOTAL_NSA_M",
@@ -1469,7 +1469,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CC_INGPRIM_TOTAL_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CC_INGPRIM_INTERESES_TOTAL_NSA_M",
@@ -1477,7 +1477,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CC_INGPRIM_INTERESES_TOTAL_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CC_INGPRIM_INTERESES_INGRESOS_NSA_M",
@@ -1485,7 +1485,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CC_INGPRIM_INTERESES_INGRESOS_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CC_INGPRIM_INTERESES_EGRESOS_TOTAL_NSA_M",
@@ -1493,7 +1493,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CC_INGPRIM_INTERESES_EGRESOS_TOTAL_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CC_INGPRIM_INTERESES_EGRESOS_FMI_NSA_M",
@@ -1501,7 +1501,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CC_INGPRIM_INTERESES_EGRESOS_FMI_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CC_INGPRIM_INTERESES_EGRESOS_OOII_NSA_M",
@@ -1509,7 +1509,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CC_INGPRIM_INTERESES_EGRESOS_OOII_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CC_INGPRIM_INTERESES_EGRESOS_OTROS_NSA_M",
@@ -1517,7 +1517,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CC_INGPRIM_INTERESES_EGRESOS_OTROS_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CC_INGPRIM_INTERESES_EGRESOS_OTROS_GOB_NSA_M",
@@ -1525,7 +1525,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CC_INGPRIM_INTERESES_EGRESOS_OTROS_GOB_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CC_INGPRIM_UTILDIV_TOTAL_NSA_M",
@@ -1533,7 +1533,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CC_INGPRIM_UTILDIV_TOTAL_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CC_INGPRIM_UTILDIV_INGRESOS_NSA_M",
@@ -1541,7 +1541,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CC_INGPRIM_UTILDIV_INGRESOS_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CC_INGPRIM_UTILDIV_EGRESOS_NSA_M",
@@ -1549,7 +1549,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CC_INGPRIM_UTILDIV_EGRESOS_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CC_INGSEC_TOTAL_NSA_M",
@@ -1557,7 +1557,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CC_INGSEC_TOTAL_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CC_INGSEC_INGRESOS_NSA_M",
@@ -1565,7 +1565,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CC_INGSEC_INGRESOS_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CC_INGSEC_EGRESOS_NSA_M",
@@ -1573,7 +1573,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CC_INGSEC_EGRESOS_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CK_NSA_M",
@@ -1581,7 +1581,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CK_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CF_TOTAL_NSA_M",
@@ -1589,7 +1589,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CF_TOTAL_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CF_IED_TOTAL_NSA_M",
@@ -1597,7 +1597,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CF_IED_TOTAL_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CF_IED_INGRESOS_NSA_M",
@@ -1605,7 +1605,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CF_IED_INGRESOS_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CF_IED_EGRESOS_NSA_M",
@@ -1613,7 +1613,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CF_IED_EGRESOS_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CF_PORT_TOTAL_NSA_M",
@@ -1621,7 +1621,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CF_PORT_TOTAL_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CF_PORT_INGRESOS_NSA_M",
@@ -1629,7 +1629,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CF_PORT_INGRESOS_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CF_PORT_EGRESOS_NSA_M",
@@ -1637,7 +1637,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CF_PORT_EGRESOS_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CF_PRESTFIN_TOTAL_NSA_M",
@@ -1645,7 +1645,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CF_PRESTFIN_TOTAL_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CF_PRESTFIN_INGRESOS_NSA_M",
@@ -1653,7 +1653,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CF_PRESTFIN_INGRESOS_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CF_PRESTFIN_EGRESOS_NSA_M",
@@ -1661,7 +1661,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CF_PRESTFIN_EGRESOS_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CF_OPFMI_TOTAL_NSA_M",
@@ -1669,7 +1669,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CF_OPFMI_TOTAL_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CF_OPFMI_INGRESOS_NSA_M",
@@ -1677,7 +1677,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CF_OPFMI_INGRESOS_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CF_OPFMI_EGRESOS_NSA_M",
@@ -1685,7 +1685,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CF_OPFMI_EGRESOS_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CF_OOII_TOTAL_NSA_M",
@@ -1693,7 +1693,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CF_OOII_TOTAL_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CF_OOII_INGRESOS_NSA_M",
@@ -1701,7 +1701,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CF_OOII_INGRESOS_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CF_OOII_EGRESOS_NSA_M",
@@ -1709,7 +1709,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CF_OOII_EGRESOS_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CF_FAE_TOTAL_NSA_M",
@@ -1717,7 +1717,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CF_FAE_TOTAL_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CF_FAE_INGRESOS_NSA_M",
@@ -1725,7 +1725,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CF_FAE_INGRESOS_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CF_FAE_EGRESOS_NSA_M",
@@ -1733,7 +1733,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CF_FAE_EGRESOS_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CF_CANJEEXT_NSA_M",
@@ -1741,7 +1741,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CF_CANJEEXT_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CF_PGCBANCOS_NSA_M",
@@ -1749,7 +1749,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CF_PGCBANCOS_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CF_FAESP_NSA_M",
@@ -1757,7 +1757,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CF_FAESP_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CF_TITULOS_NSA_M",
@@ -1765,7 +1765,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CF_TITULOS_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CF_OTRASSPN_NSA_M",
@@ -1773,7 +1773,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CF_OTRASSPN_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_CF_OTROS_NSA_M",
@@ -1781,7 +1781,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_CF_OTROS_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_NOINFORMADO_NSA_M",
@@ -1789,7 +1789,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_NOINFORMADO_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_VarRESERVAS_TRANSACCIONES_NSA_M",
@@ -1797,7 +1797,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_VarRESERVAS_TRANSACCIONES_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_VarRESERVAS_CONTABLE_NSA_M",
@@ -1805,7 +1805,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_VarRESERVAS_CONTABLE_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_AJUSTE_NSA_M",
@@ -1813,7 +1813,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_AJUSTE_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_MEMORANDUM_NSA_M",
@@ -1821,7 +1821,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_MEMORANDUM_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "RIESGO_PAIS_NSA_D",
@@ -1861,7 +1861,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_MercCamb_PRESTFIN_TOTAL_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_MercCamb_PRESTFIN_INGRESOS_NSA_M",
@@ -1869,7 +1869,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_MercCamb_PRESTFIN_INGRESOS_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_MercCamb_PRESTFIN_OOII_INGRESOS_NSA_M",
@@ -1877,7 +1877,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_MercCamb_PRESTFIN_OOII_INGRESOS_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_MercCamb_PRESTFIN_OTROS_INGRESOS_NSA_M",
@@ -1885,7 +1885,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_MercCamb_PRESTFIN_OTROS_INGRESOS_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_MercCamb_PRESTFIN_LINEAS_INGRESOS_NSA_M",
@@ -1893,7 +1893,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_MercCamb_PRESTFIN_LINEAS_INGRESOS_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_MercCamb_PRESTFIN_FinLocal_INGRESOS_NSA_M",
@@ -1901,7 +1901,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_MercCamb_PRESTFIN_FinLocal_INGRESOS_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_MercCamb_PRESTFIN_EGRESOS_NSA_M",
@@ -1909,7 +1909,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_MercCamb_PRESTFIN_EGRESOS_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_MercCamb_PRESTFIN_OOII_EGRESOS_NSA_M",
@@ -1917,7 +1917,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_MercCamb_PRESTFIN_OOII_EGRESOS_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_MercCamb_PRESTFIN_OTROS_EGRESOS_NSA_M",
@@ -1925,7 +1925,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_MercCamb_PRESTFIN_OTROS_EGRESOS_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_MercCamb_PRESTFIN_LINEAS_EGRESOS_NSA_M",
@@ -1933,7 +1933,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_MercCamb_PRESTFIN_LINEAS_EGRESOS_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "MULC_MercCamb_PRESTFIN_FinLocal_EGRESOS_NSA_M",
@@ -1941,7 +1941,7 @@
     "frecuencia": "M",
     "tipo_informacion": "Pública",
     "raw_url": "https://raw.githubusercontent.com/BaseMyP/Publica/refs/heads/main/SECTOR_EXTERNO/MULC_MercCamb_PRESTFIN_FinLocal_EGRESOS_NSA_M.json",
-    "metodo_etl": "EXCEL_MULC"
+    "metodo_etl": "API_BCRA_MULC"
   },
   {
     "serie_id": "REPO_MAE_TASAPP_NSA_D",

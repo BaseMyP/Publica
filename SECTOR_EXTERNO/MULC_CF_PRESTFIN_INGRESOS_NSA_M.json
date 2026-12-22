@@ -12,12 +12,17 @@
     "tipo_informacion": "Pública",
     "fuente": "BCRA",
     "fuente_original": "BCRA",
-    "fuente_formato": "Excel",
+    "fuente_formato": "API",
     "id_original": "bal032",
     "ultima_actualizacion": "2026-12-19T12:00:00Z",
-    "url_original": "https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/informes/anexo-estadistico-mercado-cambios-balance-cambiario.xlsx",
+    "url_original": "https://api.bcra.gob.ar/indicadorescambiarios/v1/balance",
     "revisable": true,
-    "notas": "Hoja: Balance Cambiario"
+    "notas": "Hoja: Balance Cambiario",
+    "parametros_api": {
+      "endpoint": "balance",
+      "codigo_concepto": 3022,
+      "invertir_signo": false
+    }
   },
   "observaciones": [
     {
