@@ -236,7 +236,7 @@ update_ponderador_json_serie <- function(
     lista_final,
     path_archivo,
     pretty = TRUE,
-    auto_unbox = TRUE
+    auto_unbox = TRUE, digits = NA
   )
   
   message("  > Serie guardada con éxito: ", path_archivo)

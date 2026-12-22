@@ -74,7 +74,7 @@ agregar_serie_nuevaindec <- function(serie_id,
     filter(serie_id != !!serie_id) %>%
     bind_rows(nueva_fila)
   
-  write_json(catalogo_actualizado, cat_path, pretty = TRUE, auto_unbox = TRUE)
+  write_json(catalogo_actualizado, cat_path, pretty = TRUE, auto_unbox = TRUE, digits = NA)
   message("✓ Catálogo actualizado con la serie: ", serie_id)
 }
 

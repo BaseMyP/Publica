@@ -190,7 +190,7 @@ for (serie_id in names(series)) {
       )
     ),
     pretty = TRUE,
-    auto_unbox = TRUE
+    auto_unbox = TRUE, digits = NA
   )
   
   update_catalogo(

@@ -135,7 +135,7 @@ tryCatch({
   write_json(
     list(metadatos = meta_merval_eom, observaciones = merval_eom_obs),
     path = file.path(tema_fijo, paste0(serie_id_merval_eom, ".json")),
-    pretty = TRUE, auto_unbox = TRUE
+    pretty = TRUE, auto_unbox = TRUE, digits = NA
   )
   
   update_catalogo(
@@ -157,7 +157,7 @@ tryCatch({
   write_json(
     list(metadatos = meta_merval_avg, observaciones = merval_avg_obs),
     path = file.path(tema_fijo, paste0(serie_id_merval_avg, ".json")),
-    pretty = TRUE, auto_unbox = TRUE
+    pretty = TRUE, auto_unbox = TRUE, digits = NA
   )
   
   update_catalogo(

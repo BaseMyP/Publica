@@ -169,7 +169,7 @@ for (id in series_unicas) {
   )
   
   path_archivo <- file.path("EXPECTATIVAS", paste0(id, ".json"))
-  write_json(lista_final, path_archivo, pretty = TRUE, auto_unbox = TRUE)
+  write_json(lista_final, path_archivo, pretty = TRUE, auto_unbox = TRUE, digits = NA)
   
   # F. Preparar la fila para el catálogo maestro
   nuevos_registros_catalogo[[id]] <- data.frame(
@@ -199,6 +199,6 @@ if (file.exists(cat_path)) {
   cat_final <- df_nuevos_cat
 }
 
-write_json(cat_final, cat_path, pretty = TRUE)
+write_json(cat_final, cat_path, pretty = TRUE, digits = NA)
 
 message(sprintf("¡Éxito! Se exportaron %s archivos JSON en la carpeta EXPECTATIVAS/ y el Catálogo Maestro fue actualizado.", length(series_unicas)))
