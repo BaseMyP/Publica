@@ -405,7 +405,7 @@ update_nuevaindec_json_serie <- function(serie_id, tema, metadatos_fijos, params
     lista_final <- base_actual
   }
   
-  write_json(lista_final, path_archivo, pretty = TRUE, auto_unbox = TRUE)
+  write_json(lista_final, path_archivo, pretty = TRUE, auto_unbox = TRUE, digits = NA)
   message("✓ Serie guardada: ", path_archivo)
   return(TRUE)
 }
@@ -486,7 +486,7 @@ update_bcra_json_serie <- function(id_variable, serie_id, tema, metadatos_fijos)
     lista_final <- base_actual
   }
   
-  write_json(lista_final, path_archivo, pretty = TRUE, auto_unbox = TRUE)
+  write_json(lista_final, path_archivo, pretty = TRUE, auto_unbox = TRUE, digits = NA)
   message("✓ Serie guardada: ", path_archivo)
   return(TRUE)
 }
@@ -518,7 +518,7 @@ update_catalogo <- function(serie_id, metadatos, metodo_etl, tema) {
     cat_final <- nueva_fila
   }
   
-  write_json(cat_final, cat_path, pretty = TRUE)
+  write_json(cat_final, cat_path, pretty = TRUE, digits = NA)
   message("✓ Catálogo actualizado.")
 }
 
@@ -895,7 +895,7 @@ update_indec_json_serie <- function(id_indec = NULL, serie_id, tema, metadatos_f
     lista_final <- base_actual
   }
   
-  write_json(lista_final, path_archivo, pretty = TRUE, auto_unbox = TRUE)
+  write_json(lista_final, path_archivo, pretty = TRUE, auto_unbox = TRUE, digits = NA)
   message("✓ Serie guardada: ", path_archivo)
   return(TRUE)
 }
@@ -1048,7 +1048,7 @@ update_fred_json_serie <- function(id_fred, serie_id, tema, metadatos_fijos, api
     lista_final <- base_actual
   }
   
-  write_json(lista_final, path_archivo, pretty = TRUE, auto_unbox = TRUE)
+  write_json(lista_final, path_archivo, pretty = TRUE, auto_unbox = TRUE, digits = NA)
   message("✓ Serie guardada: ", path_archivo)
   return(TRUE)
 }
