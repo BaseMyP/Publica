@@ -14,7 +14,7 @@
     "fuente_original": "Bolsas y Mercados Argentinos (BYMA)",
     "fuente_formato": "json",
     "id_original": "IAMCGRAP",
-    "ultima_actualizacion": "2026-12-24 00:12:33",
+    "ultima_actualizacion": "2026-12-25 00:02:16",
     "fecha_inicio": "1995-01-01",
     "url_original": "https://www.iamc.com.ar/",
     "revisable": false,
@@ -10651,6 +10651,12 @@
       "fecha": "2026-12-23",
       "valor": 1128395,
       "realtime_start": "2026-12-24",
+      "realtime_end": "9999-12-31"
+    },
+    {
+      "fecha": "2026-12-24",
+      "valor": 1130288,
+      "realtime_start": "2026-12-25",
       "realtime_end": "9999-12-31"
     }
   ]
