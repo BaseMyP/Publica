@@ -37,7 +37,7 @@ tryCatch({
 temp_df <- read_excel(
   archivo_tmp, 
   sheet = "Serie_diaria", 
-  skip = 27, 
+  skip = 25, 
   col_names = FALSE, 
   n_max = 1
 )
